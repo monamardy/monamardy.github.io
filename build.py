@@ -3,7 +3,7 @@ def t(en, ar, tag='span', cls='', extra=''):
     c = f' class="{cls}"' if cls else ''
     return f'<{tag}{c} {extra} data-en="{en}" data-ar="{ar}">{en}</{tag}>'
 def tags(*a): return '<ul class="tags">' + ''.join(f'<li>{x}</li>' for x in a) + '</ul>'
-def shot(src, alt): return f'<button class="shot" data-zoom="assets/{src}.webp" aria-label="Zoom: {alt}"><img src="assets/{src}.webp" alt="{alt}" loading="lazy"></button>'
+def shot(src, alt): return f'<button class="shot" data-zoom="{src}.webp" aria-label="Zoom: {alt}"><img src="{src}.webp" alt="{alt}" loading="lazy"></button>'
 def head(en, ar, sen, sar):
     return '<header class="sh">' + t(en, ar, 'h2') + t(sen, sar, 'p') + '</header>'
 
@@ -128,7 +128,7 @@ html = f'''<!doctype html>
 {t('Most designers hand off screens. I build systems that bring them to life: research and flows, components and tokens, all the way to code. Worked on products in Oman, the UAE and Saudi Arabia.','لا أكتفي بتسليم الشاشات، بل أبني أنظمة تجعلها حية: من البحث ومسارات المستخدم إلى المكونات والتوكنز وصولًا إلى الكود. عملت على منتجات في عُمان والإمارات والسعودية.','p','lead')}
 <dl class="stats"><div><dt>4+</dt>{t('years in product design','سنوات في تصميم المنتجات','dd')}</div><div><dt>3</dt>{t('Gulf countries served','دول خليجية','dd')}</div><div><dt>3</dt>{t('open-source Figma plugins','إضافات Figma مفتوحة','dd')}</div></dl>
 <p class="actions"><a class="btn" href="#work" data-en="See my work" data-ar="شاهد أعمالي">See my work</a><a class="btn ghost" href="https://www.behance.net/monamardy" target="_blank" rel="noopener" data-en="Behance ↗" data-ar="Behance ↗">Behance ↗</a></p></div>
-<figure class="portrait"><img src="assets/mona.webp" alt="Illustration of Mona" width="520" height="506"></figure>
+<figure class="portrait"><img src="mona.webp" alt="Illustration of Mona" width="520" height="506"></figure>
 </section>
 
 <section class="wrap system" aria-label="Design system showcase">
@@ -159,7 +159,7 @@ html = f'''<!doctype html>
 <p class="mail" dir="ltr"><a href="mailto:mona.mardy@gmail.com">mona.mardy@gmail.com</a> <button id="copy" class="btn ghost small" data-en="Copy" data-ar="نسخ">Copy</button></p>
 <p class="actions"><a class="btn ghost" href="https://www.behance.net/monamardy" target="_blank" rel="noopener">Behance ↗</a><a class="btn ghost" href="https://github.com/monamardy" target="_blank" rel="noopener">GitHub ↗</a><a class="btn ghost" href="https://www.linkedin.com/in/mona-elaraby-4a9229248/" target="_blank" rel="noopener">LinkedIn ↗</a></p>
 {t('Alexandria, Egypt · working across the Gulf','الإسكندرية، مصر · أعمل مع فرق الخليج','p','muted')}</div>
-<img src="assets/mona.webp" alt="" loading="lazy" width="260" height="253"></section>
+<img src="mona.webp" alt="" loading="lazy" width="260" height="253"></section>
 </main>
 <footer class="wrap">{t('Mona Elaraby · Alexandria','منى العربي · الإسكندرية')}{t('Built like a product: 3 themes, 2 languages, 1 set of components.','مبني كأنه منتج: 3 سمات، لغتان، ومجموعة مكونات واحدة.')}</footer>
 <dialog id="zoom"><button aria-label="Close">✕</button><img alt=""></dialog>
