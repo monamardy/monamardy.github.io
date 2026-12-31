@@ -30,7 +30,7 @@ def case(num, client_en, client_ar, title_en, title_ar, desc_en, desc_ar, metric
 <div class="visual">{visual}</div>
 <div class="body">{top}
 {ttl}{t(desc_en, desc_ar, 'p')}{t(metric_en, metric_ar, 'p', 'metric')}{tags(*tg)}
-<details>{t('Read the case', 'اقرأ دراسة الحالة', 'summary')}<div class="points">{pts}</div>{n}</details></div></article>'''
+</div><details class="story">{t('Read the case', 'اقرأ دراسة الحالة', 'summary')}<div class="points">{pts}</div>{n}</details></article>'''
 
 # Abstract, hand-drawn visuals for confidential work (no client screens)
 rer_visual = '''<div class="abstract" aria-label="Abstract illustration, not product screens">

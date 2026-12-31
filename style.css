@@ -145,3 +145,36 @@ h3,.body h3{font-weight:700} h2{font-size:clamp(1.9rem,3.6vw,2.7rem)} .body h3{f
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .orbit .cursor{right:auto;left:66%;bottom:auto;top:49%}
 @keyframes float{50%{transform:translateY(-6px)}}
+/* interaction states */
+.btn,.tools>button,.themer>button,.menu,.icon,.token button,.shot,dialog button,summary,.links a,.mini>a{transition:transform .18s,box-shadow .18s,background-color .18s,color .18s,border-color .18s,filter .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px color-mix(in srgb,var(--accent) 30%,transparent)}
+.btn:not(.ghost):not(.text):hover{filter:brightness(1.12)}
+.btn.ghost:hover{background:var(--accent);color:var(--on)}
+.tools>button:hover,.themer>button:hover,.menu:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.token button:hover{background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.icon:hover{background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:8px}
+.links a:hover,.mini>a:hover{transform:translateY(-2px);filter:brightness(1.2);text-decoration-thickness:2px}
+.shot{cursor:zoom-in}.shot:hover{filter:brightness(1.05);box-shadow:0 8px 20px #0002}
+.mail a:hover{text-decoration-thickness:2px}
+nav a{position:relative} nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--accent);scale:0 1;transition:scale .18s} nav a:hover::after{scale:1 1}
+.btn:active,.tools>button:active,.themer>button:active,.menu:active,.icon:active,.token button:active,summary:active,.links a:active{transform:translateY(0) scale(.96);box-shadow:none}
+:is(.btn,button,summary,a):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+/* case study: full width, columns */
+.story{grid-column:1/-1;border-top:1px solid var(--line);padding-top:16px;margin-top:-8px}
+.story summary{display:inline-flex;list-style:none;padding:0 20px;border:1.5px solid var(--accent);border-radius:999px;font-size:.95rem;user-select:none}
+.story summary::-webkit-details-marker{display:none}
+.story summary::after{content:"↓";transition:rotate .2s}.story[open] summary::after{content:"↓";rotate:180deg}
+.story summary:hover{background:var(--accent);color:var(--on);transform:translateY(-2px);box-shadow:0 8px 18px color-mix(in srgb,var(--accent) 30%,transparent)}
+.story .points{grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:18px;counter-reset:pt}
+.story .points>div:not(.mine){counter-increment:pt;padding:18px;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:12px;background:var(--bg)}
+.story .points>div:not(.mine)::before{content:"0" counter(pt);display:block;margin-bottom:8px;font:500 .8rem "IBM Plex Mono",monospace;color:var(--accent)}
+.story .points h4{font-size:1.05rem}.story .points p{margin:8px 0 0}
+.story .points .mine{margin:0;padding:18px;background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.story .points .mine h4{margin-bottom:12px}
+.story .points .mine ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;padding:0;margin:0;list-style:none}
+.story .points .mine li{position:relative;margin:0;padding:12px 14px 12px 14px;padding-inline-start:36px;background:var(--surface);border:1px solid var(--line);border-radius:10px;font-weight:500;font-size:.95rem}
+.story .points .mine li::before{content:"✓";position:absolute;inset-inline-start:14px;color:var(--accent);font-weight:700}
+.story .points{display:flex;flex-wrap:wrap}
+.story .points>div{flex:1 1 210px;min-width:0}
+.story .points>.mine{flex-basis:100%}
+.client .mark{width:128px;height:68px;padding:6px 8px}
