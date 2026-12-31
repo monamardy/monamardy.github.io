@@ -10,4 +10,4 @@ Static site (HTML, CSS, JS). English and Arabic, three themes.
 
 ## Edit
 Change the text in `build.py`, then run `python3 build.py`.
-To add a CV: put it at `assets/resume.pdf` and point the "Request CV" button to it.
+The CV is `Mona-Elaraby-CV.pdf`; replace that file to update it.

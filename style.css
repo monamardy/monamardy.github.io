@@ -80,3 +80,19 @@ dialog{margin:auto;border:0;border-radius:12px;padding:8px;background:var(--surf
 h1,h2{font-weight:700;letter-spacing:-.01em} [dir=rtl] h1,[dir=rtl] h2{letter-spacing:0}
 h3,.body h3{font-weight:700} h2{font-size:clamp(1.9rem,3.6vw,2.7rem)} .body h3{font-size:1.75rem}
 .body>p.eyebrow{font-size:1.05rem;font-weight:700}
+
+.hero{align-items:start;grid-template-columns:1.25fr 1fr}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-self:start;padding-bottom:48px}
+.collage a{display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage .c1{grid-column:1/-1}.collage .c2,.collage .c3{aspect-ratio:4/3}
+.mini .shot img{aspect-ratio:3/2;object-fit:cover}
+.proj{margin-top:14px;padding-inline-start:14px;border-inline-start:3px solid var(--accent)}
+.proj h4{margin:0;color:var(--ink);font:600 .95rem "IBM Plex Mono","IBM Plex Sans Arabic",monospace}
+.proj p{margin-top:4px}
+.contact{flex-direction:column;text-align:center}
+.contact .mail{justify-content:center}
+.icon{background:none;border:0;color:var(--accent);cursor:pointer;min-width:44px;min-height:44px;font-size:1.1rem}
+.links{display:flex;justify-content:center;flex-wrap:wrap;gap:28px}
+.links a{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:4px;padding-block:10px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.collage{padding-bottom:32px}}
