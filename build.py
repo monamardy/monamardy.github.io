@@ -158,10 +158,10 @@ def demo(kind, name, stage, controls):
 def field(en, ar, val): return f'<label class="ctl">{t(en,ar,"span","lbl")}<input type="text" value="{val}" maxlength="24" data-label></label>'
 common=lambda: seg('state','State','الحالة',STATES)+seg('mode','Mode','الوضع',[('light','Light','فاتح'),('dark','Dark','داكن')])+seg('dir','Direction','الاتجاه',[('ltr','LTR','LTR'),('rtl','RTL','RTL')])
 playground=('<div class="play">'
+ +demo('input','Input Field','<div class="nf"></div>',
+   seg('type','Type','النوع',[('text','Text','نص'),('email','Email','بريد'),('phone','Phone','هاتف'),('search','Search','بحث'),('select','Dropdown','قائمة'),('date','Date','تاريخ'),('number','Number','رقم'),('area','Text area','نص طويل')])+seg('state','State','الحالة',[('default','Default','عادي'),('hover','Hover','مرور'),('focus','Focus','تركيز'),('filled','Filled','ممتلئ'),('error','Error','خطأ'),('success','Success','نجاح'),('disabled','Disabled','معطل'),('readonly','Read only','للقراءة')])+seg('size','Size','المقاس',[('md','md','md'),('lg','lg','lg')])+seg('req','Required','إلزامي',[('true','On','نعم'),('false','Off','لا')])+seg('help','Helper','مساعدة',[('true','On','نعم'),('false','Off','لا')])+seg('icon','Icon','أيقونة',[('false','Off','لا'),('true','On','نعم')])+seg('mode','Mode','الوضع',[('light','Light','فاتح'),('dark','Dark','داكن')])+seg('dir','Direction','الاتجاه',[('ltr','English','English'),('rtl','عربي','عربي')]))
  +demo('button','Button','<button type="button" class="button button--primary button--md"><span class="button__label">Book now</span></button>',
    field('Label','النص','Book now')+seg('size','Size','المقاس',[('md','md','md'),('lg','lg','lg')])+common())
- +demo('chip','Filter Chip','<button type="button" class="filter-chip"><span>Price</span></button>',
-   field('Label','النص','Price')+seg('selected','Selected','محدد',[('false','Off','لا'),('true','On','نعم')])+seg('drop','Dropdown','قائمة',[('false','Off','لا'),('true','On','نعم')])+common())
  +'</div>')
 
 groups=[('UX','تجربة المستخدم',['User flows','Journeys','Wireframes','Prototyping','Edge cases','Service design']),
@@ -201,7 +201,7 @@ html = f'''<!doctype html>
 <section id="gov" class="wrap">{head('Government projects','المشاريع الحكومية','Bilingual Arabic and English services for Saudi Arabia, the UAE and Oman: user flows, DGA and TDRA design systems, tokens and component libraries.','خدمات ثنائية اللغة (عربي وإنجليزي) في السعودية والإمارات وعُمان: مسارات المستخدم، وأنظمة تصميم وفق DGA وTDRA، وتوكنز ومكتبات مكونات.')}{''.join(cases[:3])}</section>
 <section id="process" class="wrap">{head('My UX process','طريقتي في تجربة المستخدم','Five steps, with a real example from the UAE Ministry of Justice.','خمس خطوات، بمثال حقيقي من وزارة العدل الإماراتية.')}{tabbed('ux',ux_steps)}</section>
 <section id="work" class="wrap">{head('Personal Projects','مشاريع شخصية','Things I design and build on my own, all the way to code.','أشياء أصممها وأبنيها بنفسي حتى الكود.')}{cases[3]}</section>
-<section id="play" class="wrap">{head('Try my components','جرّب مكوناتي','Two real components from Nuzul, running on its tokens. Change them yourself.','مكونان حقيقيان من نُزُل يعملان بتوكنز المشروع. غيّرهما بنفسك.')}{playground}</section>
+<section id="play" class="wrap">{head('Try my components','جرّب مكوناتي','An input field and a button, both running on Nuzul tokens. Change them yourself.','حقل إدخال وزر يعملان بتوكنز نُزُل. غيّرهما بنفسك.')}{playground}</section>
 <section id="dsystem" class="wrap">{head('How I build a design system','كيف أبني نظام تصميم','From inherited screens to a system the team can keep using.','من شاشات موروثة إلى نظام يستمر الفريق في استخدامه.')}{tabbed('ds',ds_steps)}</section>
 <section id="more" class="wrap">{head('More work','أعمال أخرى','Side projects, tools and earlier work.','مشاريع جانبية وأدوات وأعمال سابقة.')}<div class="grid">{''.join(more)}</div></section>
 
