@@ -178,3 +178,5 @@ nav a{position:relative} nav a::after{content:"";position:absolute;left:0;right:
 .story .points>div{flex:1 1 210px;min-width:0}
 .story .points>.mine{flex-basis:100%}
 .client .mark{width:128px;height:68px;padding:6px 8px}
+/* secondary hover: half-strength accent */
+.btn.ghost:hover,.tools>button:hover,.themer>button:hover,.menu:hover{background:color-mix(in srgb,var(--accent) 50%,transparent);border-color:color-mix(in srgb,var(--accent) 50%,transparent);color:var(--ink)}
