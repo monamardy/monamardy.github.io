@@ -23,3 +23,16 @@ const dlg=$('#zoom');
 $$('.shot').forEach(s=>s.onclick=()=>{dlg.querySelector('img').src=s.dataset.zoom;dlg.querySelector('img').alt=s.querySelector('img').alt;dlg.showModal()});
 dlg.onclick=e=>{if(e.target===dlg||e.target.tagName==='BUTTON')dlg.close()};
 if('IntersectionObserver' in window){root.classList.add('js');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -5% 0px'});$$('.case,.mini,.box').forEach(e=>io.observe(e))}
+
+$$('.tabs').forEach(tabs=>{const bs=[...tabs.querySelectorAll('[role=tab]')];bs.forEach(b=>b.onclick=()=>bs.forEach(x=>{const on=x===b;x.setAttribute('aria-selected',on);document.getElementById(x.dataset.tab).hidden=!on}))});
+$$('.demo').forEach(d=>{const kind=d.dataset.demo,stage=d.querySelector('.stage'),el=stage.firstElementChild,input=d.querySelector('[data-label]'),out=d.querySelector('.usage');
+  const v={state:'default',mode:'light',dir:'ltr',size:'md',selected:'false',drop:'false'};
+  function draw(){const off=v.state==='disabled',label=input.value||' ';stage.dataset.theme=v.mode;stage.dir=v.dir;el.disabled=off;
+    if(off||v.state==='default')delete el.dataset.state;else el.dataset.state=v.state;
+    el.querySelector('span').textContent=label;
+    if(kind==='button'){el.className='button button--primary button--'+v.size;out.textContent=`<Button hierarchy="Primary" size="${v.size}"${off?' disabled':''}>${label}</Button>`}
+    else{const on=v.selected==='true';el.className='filter-chip'+(on?' filter-chip--selected':'');el.querySelector('svg')?.remove();
+      if(v.drop==='true')el.insertAdjacentHTML('beforeend','<svg class="filter-chip__icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8l5 5 5-5"/></svg>');
+      out.textContent=`<FilterChip label="${label}"${on?' selected':''}${v.drop==='true'?' showDropdown':''}${off?' disabled':''} />`}}
+  d.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>{v[b.dataset.set]=b.dataset.val;d.querySelectorAll(`[data-set="${b.dataset.set}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+  input.oninput=draw;draw()});

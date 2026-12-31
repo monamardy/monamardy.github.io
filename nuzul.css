@@ -1,0 +1,475 @@
+/* Nuzul tokens and components, generated from github.com/monamardy/Agentic-Design-System- */
+
+
+.nz {
+  --color-brand-50: #eef5f4; 
+  --color-brand-100: #dbebe9; 
+  --color-brand-200: #b4d6d2; 
+  --color-brand-300: #7abab4; 
+  --color-brand-400: #09968f; 
+  --color-brand-500: #036762; 
+  --color-brand-600: #02544f; 
+  --color-brand-700: #00403d; 
+  --color-brand-800: #012d2b; 
+  --color-neutral-0: #fff9f3; 
+  --color-neutral-50: #fff9f3; 
+  --color-neutral-75: #fcf8f1; 
+  --color-neutral-100: #f7f5ee; 
+  --color-neutral-200: #ebeae4; 
+  --color-neutral-300: #d7d7d1; 
+  --color-neutral-350: #c7c9c2; 
+  --color-neutral-400: #a4a8a1; 
+  --color-neutral-450: #8a8f89; 
+  --color-neutral-500: #6a726b; 
+  --color-neutral-600: #505a55; 
+  --color-neutral-700: #3c4944; 
+  --color-neutral-800: #1e2e2b; 
+  --color-neutral-900: #0c201f; 
+  --color-green-100: #dcfce7; 
+  --color-green-700: #15803d; 
+  --color-red-100: #fee2e2; 
+  --color-red-500: #db2426; 
+  --color-red-600: #b31f20; 
+  --color-red-700: #901b1a; 
+  --color-amber-100: #fef3c7; 
+  --color-amber-700: #b45309; 
+  --color-brand-alpha-10: rgba(9, 150, 143, 0.1); 
+  --color-brand-alpha-14: rgba(9, 150, 143, 0.14); 
+  --color-brand-alpha-18: rgba(9, 150, 143, 0.18); 
+  --color-ink-750: #202929; 
+  --color-ink-800: #1b2121; 
+  --color-ink-850: #161c1c; 
+  --color-ink-900: #101819; 
+  --color-ink-950: #061314; 
+  --color-base-white: #ffffff; 
+  --color-base-black: #000000; 
+  --color-ink-alpha-0: rgba(19, 42, 44, 0); 
+  --color-ink-alpha-72: rgba(19, 42, 44, 0.72); 
+  --color-white-alpha-0: rgba(255, 255, 255, 0); 
+  --color-white-alpha-4: rgba(255, 255, 255, 0.04); 
+  --color-white-alpha-6: rgba(255, 255, 255, 0.06); 
+  --color-white-alpha-8: rgba(255, 255, 255, 0.08); 
+  --color-white-alpha-10: rgba(255, 255, 255, 0.1); 
+  --color-white-alpha-14: rgba(255, 255, 255, 0.14); 
+  --color-orange-300: #f6b773; 
+  --color-orange-800: #8b3f05; 
+  --color-sand-50: #f4f2ed; 
+  --color-sand-100: #eae6de; 
+  --color-slate-700: #343b4b; 
+  --border-radius-0: 0px; 
+  --border-radius-4: 4px; 
+  --border-radius-8: 8px; 
+  --border-radius-12: 12px; 
+  --border-radius-20: 20px; 
+  --border-radius-24: 24px; 
+  --border-radius-999: 999px; 
+  --scale-0: 0px; 
+  --scale-1: 1px; 
+  --scale-2: 2px; 
+  --scale-4: 4px; 
+  --scale-8: 8px; 
+  --scale-12: 12px; 
+  --scale-16: 16px; 
+  --scale-20: 20px; 
+  --scale-24: 24px; 
+  --scale-28: 28px; 
+  --scale-32: 32px; 
+  --scale-36: 36px; 
+  --scale-44: 44px; 
+  --scale-48: 48px; 
+  --scale-52: 52px; 
+  --scale-56: 56px; 
+  --font-size-11: 11px; 
+  --font-size-12: 12px; 
+  --font-size-14: 14px; 
+  --font-family-readex-pro: 'Readex Pro'; 
+  --font-weight-400: 400; 
+  --font-weight-500: 500; 
+  --font-weight-600: 600; 
+  --font-weight-700: 700; 
+  --background-brand-on-solid-pressed: rgba(255, 255, 255, 0.28); 
+  --background-brand-on-solid-subtle-default: rgba(255, 255, 255, 0.16); 
+  --border-brand-on-solid-subtle-default: rgba(255, 255, 255, 0.28); 
+  --effects-bevel-brand-highlight-default: rgba(255, 255, 255, 0.34); 
+  --effects-bevel-brand-shade-default: rgba(67, 20, 65, 0.24); 
+  --effects-bevel-neutral-highlight-default: #ffffff; 
+  --effects-bevel-neutral-shade-default: rgba(211, 215, 224, 0.6); 
+  --effects-glass-border-default: rgba(255, 255, 255, 0.8); 
+  --effects-glass-fill-default: rgba(255, 255, 255, 0.74); 
+  --effects-gloss-brand-default: rgba(255, 255, 255, 0.16); 
+  --effects-gloss-brand-hover: rgba(255, 255, 255, 0.28); 
+  --effects-gloss-brand-pressed: rgba(255, 255, 255, 0.08); 
+  --effects-gloss-brand-mid-default: rgba(255, 255, 255, 0.04); 
+  --effects-gloss-brand-mid-hover: rgba(255, 255, 255, 0.1); 
+  --effects-gloss-brand-mid-pressed: rgba(255, 255, 255, 0.04); 
+  --effects-gloss-neutral-bottom-default: #f3f5f9; 
+  --effects-gloss-neutral-top-default: rgba(255, 255, 255, 0); 
+  --effects-inset-brand-pressed: rgba(67, 20, 65, 0.32); 
+  --effects-inset-neutral-pressed: rgba(12, 27, 60, 0.12); 
+  --effects-shadow-popover-default: rgba(12, 27, 60, 0.12); 
+  --effects-shadow-xs-default: rgba(12, 27, 60, 0.04); 
+  --border-radius-none: var(--border-radius-0); 
+  --border-radius-xs: var(--border-radius-4); 
+  --border-radius-md: var(--border-radius-12); 
+  --border-radius-lg: var(--border-radius-20); 
+  --border-radius-xl: var(--border-radius-24); 
+  --border-radius-full: var(--border-radius-999); 
+  --font-size-text-xs: var(--font-size-11); 
+  --font-size-text-sm: var(--font-size-12); 
+  --font-size-text-base: var(--font-size-14); 
+  --font-size-text-md: var(--scale-16); 
+  --font-size-text-lg: var(--scale-20); 
+  --font-size-headline-xs: var(--scale-28); 
+  --font-family-headline: var(--font-family-readex-pro); 
+  --font-family-text: var(--font-family-readex-pro); 
+  --font-weight-regular: var(--font-weight-400); 
+  --font-weight-medium: var(--font-weight-500); 
+  --font-weight-semibold: var(--font-weight-600); 
+  --font-weight-bold: var(--font-weight-700); 
+  --spacing-none: var(--scale-0); 
+  --spacing-2xs: var(--scale-2); 
+  --spacing-xs: var(--scale-4); 
+  --spacing-sm: var(--scale-8); 
+  --spacing-md: var(--scale-12); 
+  --spacing-lg: var(--scale-16); 
+  --spacing-xl: var(--scale-20); 
+  --spacing-2xl: var(--scale-24); 
+  --spacing-3xl: var(--scale-32); 
+  --border-width-sm: var(--scale-1); 
+  --border-width-md: var(--scale-2); 
+  --component-height-xs: var(--scale-28); 
+  --component-height-sm: var(--scale-36); 
+  --component-height-md: var(--scale-44); 
+  --component-height-lg: var(--scale-48); 
+  --component-height-xl: var(--scale-52); 
+  --component-height-2xl: var(--scale-56); 
+  --icon-size-xs: var(--scale-12); 
+  --icon-size-sm: var(--scale-16); 
+  --icon-size-md: var(--scale-20); 
+  --icon-size-lg: var(--scale-24); 
+  --icon-size-xl: var(--scale-32); 
+  --line-height-text-xs: var(--scale-16); 
+  --line-height-text-sm: var(--scale-20); 
+  --line-height-text-base: var(--scale-20); 
+  --line-height-text-md: var(--scale-24); 
+  --line-height-text-lg: var(--scale-28); 
+  --line-height-headline-xs: var(--scale-36); 
+  --background-brand-on-solid-default: var(--color-base-white); 
+  --background-brand-solid-default: var(--color-brand-500); 
+  --background-brand-solid-hover: var(--color-brand-600); 
+  --background-brand-solid-pressed: var(--color-brand-700); 
+  --background-brand-solid-focus: var(--color-brand-500); 
+  --background-brand-solid-disabled: var(--color-neutral-200); 
+  --background-brand-subtle-hover: var(--color-brand-100); 
+  --background-brand-subtle-pressed: var(--color-brand-200); 
+  --background-brand-subtle-focus: var(--color-brand-50); 
+  --background-canvas-default: var(--color-neutral-100); 
+  --background-error-solid-default: var(--color-red-500); 
+  --background-error-solid-hover: var(--color-red-600); 
+  --background-error-solid-pressed: var(--color-red-700); 
+  --background-error-solid-focus: var(--color-red-500); 
+  --background-error-subtle-default: var(--color-red-100); 
+  --background-on-media-default: var(--color-base-white); 
+  --background-primary-default: var(--color-base-white); 
+  --background-primary-pressed: var(--color-neutral-200); 
+  --background-primary-inverse-default: var(--color-neutral-900); 
+  --background-primary-solid-default: var(--color-neutral-900); 
+  --background-secondary-default: var(--color-neutral-200); 
+  --background-secondary-hover: var(--color-neutral-100); 
+  --background-secondary-pressed: var(--color-neutral-200); 
+  --background-secondary-focus: var(--color-neutral-100); 
+  --background-success-subtle-default: var(--color-green-100); 
+  --background-system-island-default: var(--color-base-black); 
+  --background-tertiary-default: var(--color-neutral-100); 
+  --background-warning-subtle-default: var(--color-amber-100); 
+  --border-brand-default: var(--color-brand-500); 
+  --border-brand-pressed: var(--color-brand-700); 
+  --border-brand-focus: var(--color-brand-500); 
+  --border-error-default: var(--color-red-700); 
+  --border-primary-default: var(--color-neutral-300); 
+  --border-primary-strong-default: var(--color-neutral-500); 
+  --border-secondary-default: var(--color-neutral-200); 
+  --effects-scrim-top-default: var(--color-ink-alpha-0); 
+  --effects-scrim-bottom-default: var(--color-ink-alpha-72); 
+  --effects-ring-brand-default: var(--color-brand-500); 
+  --effects-surface-highlight-default: var(--color-white-alpha-0); 
+  --icon-brand-default: var(--color-brand-600); 
+  --icon-brand-pressed: var(--color-brand-800); 
+  --icon-brand-on-solid-default: var(--color-base-white); 
+  --icon-error-on-solid-default: var(--color-base-white); 
+  --icon-primary-default: var(--color-neutral-900); 
+  --icon-primary-pressed: var(--color-neutral-900); 
+  --icon-primary-disabled: var(--color-neutral-400); 
+  --icon-primary-inverse-default: var(--color-base-white); 
+  --icon-secondary-default: var(--color-neutral-700); 
+  --icon-tertiary-default: var(--color-neutral-600); 
+  --icon-warning-default: var(--color-orange-800); 
+  --map-building-default: var(--color-sand-100); 
+  --map-land-default: var(--color-sand-50); 
+  --map-road-major-default: var(--color-base-white); 
+  --map-water-default: var(--color-brand-100); 
+  --text-brand-default: var(--color-brand-600); 
+  --text-brand-hover: var(--color-brand-700); 
+  --text-brand-pressed: var(--color-brand-800); 
+  --text-brand-focus: var(--color-brand-600); 
+  --text-brand-on-canvas-default: var(--color-brand-600); 
+  --text-brand-on-solid-default: var(--color-base-white); 
+  --text-error-on-solid-default: var(--color-base-white); 
+  --text-on-media-default: var(--color-base-white); 
+  --text-primary-default: var(--color-neutral-900); 
+  --text-primary-hover: var(--color-neutral-800); 
+  --text-primary-pressed: var(--color-neutral-900); 
+  --text-primary-focus: var(--color-neutral-900); 
+  --text-primary-disabled: var(--color-neutral-400); 
+  --text-primary-inverse-default: var(--color-base-white); 
+  --text-primary-on-subtle-default: var(--color-neutral-900); 
+  --text-secondary-default: var(--color-neutral-700); 
+  --text-tertiary-default: var(--color-neutral-600); 
+  --button-color-background-primary-default: var(--background-brand-solid-default); 
+  --button-color-background-primary-hover: var(--background-brand-solid-hover); 
+  --button-color-background-primary-disabled: var(--background-brand-solid-disabled); 
+  --button-color-background-secondary-default: var(--background-primary-default); 
+  --button-color-background-secondary-hover: var(--background-secondary-default); 
+  --button-color-border-secondary-default: var(--border-primary-default); 
+  --button-color-text-primary-default: var(--text-brand-on-solid-default); 
+  --button-color-text-primary-disabled: var(--text-primary-disabled); 
+  --button-color-text-secondary-default: var(--text-primary-default); 
+  --input-color-background-default: var(--background-primary-default); 
+  --input-color-border-default: var(--border-primary-default); 
+  --input-color-border-focused: var(--background-brand-solid-default); 
+  --input-color-border-error: var(--border-error-default); 
+  --sign-in-button-color-background-apple-default: var(--background-system-island-default); 
+  --sign-in-button-color-text-apple-default: var(--text-on-media-default); 
+}
+
+
+.nz[data-theme="dark"] {
+  --background-brand-on-solid-pressed: rgba(255, 255, 255, 0.28); 
+  --background-brand-on-solid-subtle-default: rgba(255, 255, 255, 0.16); 
+  --border-brand-on-solid-subtle-default: rgba(255, 255, 255, 0.28); 
+  --effects-bevel-brand-highlight-default: rgba(255, 255, 255, 0.34); 
+  --effects-bevel-brand-shade-default: rgba(67, 20, 65, 0.24); 
+  --effects-bevel-neutral-highlight-default: rgba(255, 255, 255, 0.1); 
+  --effects-bevel-neutral-shade-default: rgba(0, 0, 0, 0.24); 
+  --effects-glass-border-default: rgba(255, 255, 255, 0.12); 
+  --effects-glass-fill-default: rgba(27, 32, 41, 0.8); 
+  --effects-gloss-brand-default: rgba(255, 255, 255, 0.16); 
+  --effects-gloss-brand-hover: rgba(255, 255, 255, 0.28); 
+  --effects-gloss-brand-pressed: rgba(255, 255, 255, 0.08); 
+  --effects-gloss-brand-mid-default: rgba(255, 255, 255, 0.04); 
+  --effects-gloss-brand-mid-hover: rgba(255, 255, 255, 0.1); 
+  --effects-gloss-brand-mid-pressed: rgba(255, 255, 255, 0.04); 
+  --effects-gloss-neutral-bottom-default: rgba(255, 255, 255, 0); 
+  --effects-gloss-neutral-top-default: rgba(255, 255, 255, 0.06); 
+  --effects-inset-brand-pressed: rgba(67, 20, 65, 0.32); 
+  --effects-inset-neutral-pressed: rgba(0, 0, 0, 0.3); 
+  --effects-shadow-popover-default: rgba(0, 0, 0, 0.56); 
+  --effects-shadow-xs-default: rgba(0, 0, 0, 0.3); 
+  --background-brand-on-solid-default: var(--color-base-white); 
+  --background-brand-solid-default: var(--color-brand-500); 
+  --background-brand-solid-hover: var(--color-brand-600); 
+  --background-brand-solid-pressed: var(--color-brand-700); 
+  --background-brand-solid-focus: var(--color-brand-500); 
+  --background-brand-solid-disabled: var(--color-ink-800); 
+  --background-brand-subtle-hover: var(--color-brand-alpha-14); 
+  --background-brand-subtle-pressed: var(--color-brand-alpha-18); 
+  --background-brand-subtle-focus: var(--color-brand-alpha-10); 
+  --background-canvas-default: var(--color-ink-950); 
+  --background-error-solid-default: var(--color-red-500); 
+  --background-error-solid-hover: var(--color-red-600); 
+  --background-error-solid-pressed: var(--color-red-700); 
+  --background-error-solid-focus: var(--color-red-500); 
+  --background-error-subtle-default: var(--color-red-700); 
+  --background-on-media-default: var(--color-base-white); 
+  --background-primary-default: var(--color-ink-900); 
+  --background-primary-pressed: var(--color-white-alpha-8); 
+  --background-primary-inverse-default: var(--color-neutral-75); 
+  --background-primary-solid-default: var(--color-ink-750); 
+  --background-secondary-default: var(--color-ink-850); 
+  --background-secondary-hover: var(--color-ink-800); 
+  --background-secondary-pressed: var(--color-ink-750); 
+  --background-secondary-focus: var(--color-ink-800); 
+  --background-success-subtle-default: var(--color-green-700); 
+  --background-system-island-default: var(--color-base-black); 
+  --background-tertiary-default: var(--color-ink-800); 
+  --background-warning-subtle-default: var(--color-amber-700); 
+  --border-brand-default: var(--color-brand-400); 
+  --border-brand-pressed: var(--color-brand-300); 
+  --border-brand-focus: var(--color-brand-400); 
+  --border-error-default: var(--color-red-100); 
+  --border-primary-default: var(--color-white-alpha-10); 
+  --border-primary-strong-default: var(--color-white-alpha-14); 
+  --border-secondary-default: var(--color-white-alpha-6); 
+  --effects-scrim-top-default: var(--color-ink-alpha-0); 
+  --effects-scrim-bottom-default: var(--color-ink-alpha-72); 
+  --effects-ring-brand-default: var(--color-brand-400); 
+  --effects-surface-highlight-default: var(--color-white-alpha-4); 
+  --icon-brand-default: var(--color-brand-300); 
+  --icon-brand-pressed: var(--color-brand-100); 
+  --icon-brand-on-solid-default: var(--color-base-white); 
+  --icon-error-on-solid-default: var(--color-base-white); 
+  --icon-primary-default: var(--color-neutral-75); 
+  --icon-primary-pressed: var(--color-neutral-75); 
+  --icon-primary-disabled: var(--color-neutral-600); 
+  --icon-primary-inverse-default: var(--color-neutral-900); 
+  --icon-secondary-default: var(--color-neutral-350); 
+  --icon-tertiary-default: var(--color-neutral-450); 
+  --icon-warning-default: var(--color-orange-300); 
+  --map-building-default: var(--color-ink-800); 
+  --map-land-default: var(--color-ink-850); 
+  --map-road-major-default: var(--color-slate-700); 
+  --map-water-default: var(--color-brand-800); 
+  --text-brand-default: var(--color-brand-300); 
+  --text-brand-hover: var(--color-brand-200); 
+  --text-brand-pressed: var(--color-brand-100); 
+  --text-brand-focus: var(--color-brand-300); 
+  --text-brand-on-canvas-default: var(--color-brand-300); 
+  --text-brand-on-solid-default: var(--color-base-white); 
+  --text-error-on-solid-default: var(--color-base-white); 
+  --text-on-media-default: var(--color-base-white); 
+  --text-primary-default: var(--color-neutral-75); 
+  --text-primary-hover: var(--color-base-white); 
+  --text-primary-pressed: var(--color-neutral-75); 
+  --text-primary-focus: var(--color-neutral-75); 
+  --text-primary-disabled: var(--color-neutral-500); 
+  --text-primary-inverse-default: var(--color-neutral-900); 
+  --text-primary-on-subtle-default: var(--color-neutral-0); 
+  --text-secondary-default: var(--color-neutral-350); 
+  --text-tertiary-default: var(--color-neutral-450); 
+  --button-color-background-primary-default: var(--background-brand-solid-default); 
+  --button-color-background-primary-hover: var(--background-brand-solid-hover); 
+  --button-color-background-primary-disabled: var(--background-brand-solid-disabled); 
+  --button-color-background-secondary-default: var(--background-primary-default); 
+  --button-color-background-secondary-hover: var(--background-secondary-default); 
+  --button-color-border-secondary-default: var(--border-primary-default); 
+  --button-color-text-primary-default: var(--text-brand-on-solid-default); 
+  --button-color-text-primary-disabled: var(--text-primary-disabled); 
+  --button-color-text-secondary-default: var(--text-primary-default); 
+  --input-color-background-default: var(--background-primary-default); 
+  --input-color-border-default: var(--border-primary-default); 
+  --input-color-border-focused: var(--background-brand-solid-default); 
+  --input-color-border-error: var(--border-error-default); 
+  --sign-in-button-color-background-apple-default: var(--background-system-island-default); 
+  --sign-in-button-color-text-apple-default: var(--text-on-media-default); 
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  border: none;
+  margin: var(--spacing-none);
+  font-family: var(--font-family-text);
+  font-weight: var(--font-weight-semibold);
+  cursor: pointer;
+  background: none;
+}
+.button__icon { width: var(--icon-size-sm); height: var(--icon-size-sm); }
+.button:disabled { cursor: not-allowed; }
+
+
+.button--md { font-size: var(--font-size-text-base); line-height: var(--line-height-text-base); }
+.button--lg { font-size: var(--font-size-text-md); line-height: var(--line-height-text-md); }
+
+
+.button--primary {
+  min-height: var(--component-height-lg);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--border-radius-full);
+  background: var(--button-color-background-primary-default);
+  color: var(--button-color-text-primary-default);
+}
+.button--primary:hover,
+.button--primary[data-state='hover'] { background: var(--button-color-background-primary-hover); }
+.button--primary:active,
+.button--primary[data-state='pressed'] { background: var(--background-brand-solid-pressed); }
+.button--primary:focus-visible,
+.button--primary[data-state='focus'] {
+  outline: none;
+  background: var(--background-brand-solid-focus);
+  box-shadow:
+    0 0 0 var(--spacing-2xs) var(--background-primary-default),
+    0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
+}
+.button--primary:disabled {
+  background: var(--button-color-background-primary-disabled);
+  color: var(--button-color-text-primary-disabled);
+}
+
+
+.button--link {
+  padding: var(--spacing-none);
+  border-radius: var(--border-radius-xs);
+  color: var(--text-brand-on-canvas-default);
+}
+.button--link:hover,
+.button--link[data-state='hover'] { color: var(--text-brand-hover); }
+.button--link:active,
+.button--link[data-state='pressed'] { color: var(--text-brand-pressed); }
+.button--link:focus-visible,
+.button--link[data-state='focus'] {
+  outline: var(--border-width-md) solid var(--border-brand-focus);
+  color: var(--text-brand-focus);
+}
+.button--link:disabled { color: var(--text-primary-disabled); }
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: var(--spacing-xs);
+  box-sizing: border-box;
+  height: var(--component-height-md);
+  padding: var(--spacing-sm);
+  border: var(--border-width-sm) solid var(--border-secondary-default);
+  border-radius: var(--border-radius-full);
+  background:
+    linear-gradient(var(--effects-gloss-neutral-top-default), var(--effects-gloss-neutral-bottom-default)),
+    var(--background-primary-default);
+  box-shadow:
+    inset 0 var(--border-width-sm) var(--border-width-sm) var(--effects-bevel-neutral-highlight-default),
+    inset 0 calc(-1 * var(--border-width-md)) 0 var(--effects-bevel-neutral-shade-default);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-text-base);
+  line-height: var(--line-height-text-base);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  color: var(--text-primary-default);
+  cursor: pointer;
+}
+.filter-chip__icon { width: var(--icon-size-sm); height: var(--icon-size-sm); color: var(--icon-primary-default); }
+.filter-chip--selected {
+  border-color: var(--border-brand-default);
+  background:
+    linear-gradient(var(--effects-gloss-brand-default), var(--effects-gloss-brand-mid-default)),
+    var(--background-brand-solid-default);
+  box-shadow:
+    inset 0 var(--border-width-sm) var(--border-width-sm) var(--effects-bevel-brand-highlight-default),
+    inset 0 calc(-1 * var(--border-width-md)) 0 var(--effects-bevel-brand-shade-default);
+  color: var(--text-brand-on-solid-default);
+}
+.filter-chip--selected .filter-chip__icon { color: var(--icon-brand-on-solid-default); }
+.filter-chip:focus-visible,
+.filter-chip[data-state='focus'] {
+  outline: none;
+  box-shadow: 0 0 0 var(--spacing-2xs) var(--background-primary-default), 0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
+}
+
+
+.filter-chip:hover,
+.filter-chip[data-state='hover'] { background: var(--background-secondary-hover); }
+.filter-chip:active,
+.filter-chip[data-state='pressed'] { background: var(--background-secondary-pressed); }
+.filter-chip--selected:hover,
+.filter-chip--selected[data-state='hover'] { background: var(--background-brand-solid-hover); }
+.filter-chip--selected:active,
+.filter-chip--selected[data-state='pressed'] { background: var(--background-brand-solid-pressed); }
+.filter-chip:disabled,
+.filter-chip--selected:disabled {
+  cursor: not-allowed;
+  border-color: var(--border-secondary-default);
+  background: var(--background-secondary-default);
+  box-shadow: none;
+  color: var(--text-primary-disabled);
+}
+.filter-chip:disabled .filter-chip__icon { color: var(--icon-primary-disabled); }

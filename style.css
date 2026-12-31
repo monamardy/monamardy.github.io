@@ -180,3 +180,40 @@ nav a{position:relative} nav a::after{content:"";position:absolute;left:0;right:
 .client .mark{width:128px;height:68px;padding:6px 8px}
 /* secondary hover: half-strength accent */
 .btn.ghost:hover,.tools>button:hover,.themer>button:hover,.menu:hover{background:color-mix(in srgb,var(--accent) 50%,transparent);border-color:color-mix(in srgb,var(--accent) 50%,transparent);color:var(--ink)}
+/* process tabs */
+.tabs{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.steps{display:flex;flex-wrap:wrap;gap:8px}
+.steps button{flex:1 1 150px;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:600 .92rem inherit;font-family:inherit;cursor:pointer;text-align:start;transition:.18s}
+.steps button b{font:500 .8rem "IBM Plex Mono",monospace;color:var(--accent)}
+.steps button:hover{border-color:var(--accent);transform:translateY(-2px)}
+.steps button[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.steps button[aria-selected=true] b{color:var(--on)}
+.tabs [role=tabpanel]{padding:22px 6px 4px}
+.tabs .do{font-size:1.15rem;margin:0 0 14px;max-width:70ch}
+.tabs .out{margin:0;padding:12px 16px;border-inline-start:3px solid var(--accent);background:var(--bg);border-radius:8px;color:var(--muted)}
+.tabs .out strong{color:var(--ink)}
+/* playground */
+.play{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.demo{display:flex;flex-direction:column;gap:12px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);min-width:0}
+.demo h3{margin:0}
+.stage{display:grid;place-items:center;min-height:150px;border-radius:12px;border:1px dashed var(--line);background:var(--background-primary-default,#fff)}
+.ctl{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ctl .lbl{width:82px;flex:none;font-size:.85rem;font-weight:600;color:var(--muted)}
+.ctl input{flex:1;min-width:0;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.seg{display:flex;flex-wrap:wrap;gap:4px}
+.seg button{min-height:34px;padding:0 11px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);font:500 .8rem inherit;font-family:inherit;cursor:pointer;transition:.15s}
+.seg button:hover{background:color-mix(in srgb,var(--accent) 25%,transparent)}
+.seg button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.usage{display:block;margin-top:auto;padding:12px;border-radius:8px;background:var(--bg);font:400 .78rem/1.6 "IBM Plex Mono",monospace;overflow-wrap:anywhere}
+/* skills map */
+.smap-title{margin:48px 0 20px;text-align:center;font-size:1.5rem}
+.smap{display:grid;grid-template-columns:1fr 1fr;gap:28px 72px;position:relative}
+.core{position:absolute;left:50%;top:50%;translate:-50% -50%;width:108px;height:108px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--on);font-weight:700;font-size:1.1rem;box-shadow:0 0 0 12px color-mix(in srgb,var(--accent) 18%,transparent);z-index:2}
+.branch{position:relative;padding:22px;border:1.5px solid var(--line);border-radius:28px;background:var(--surface);transition:.2s}
+.branch:hover{border-color:var(--accent);transform:translateY(-3px)}
+.branch h3{margin:0 0 12px;color:var(--accent)}
+.branch ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.branch li{padding:6px 13px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:.85rem}
+.b0{border-bottom-right-radius:70px}.b1{border-bottom-left-radius:70px}.b2{border-top-right-radius:70px}.b3{border-top-left-radius:70px}
+html[dir=rtl] .b0{border-radius:28px 28px 28px 70px}html[dir=rtl] .b1{border-radius:28px 28px 70px 28px}html[dir=rtl] .b2{border-radius:70px 28px 28px 28px}html[dir=rtl] .b3{border-radius:28px 70px 28px 28px}
+@media(max-width:860px){.play,.smap{grid-template-columns:1fr}.smap{gap:14px}.core{position:static;translate:none;justify-self:center}.branch,html[dir=rtl] .branch{border-radius:24px}.steps button{flex-basis:130px}}
