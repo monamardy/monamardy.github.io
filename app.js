@@ -7,7 +7,12 @@ function setLang(l){lang=l==='ar'?'ar':'en';root.lang=lang;root.dir=lang==='ar'?
   $$('[data-en]').forEach(e=>e.innerHTML=e.dataset[lang]);$('#lang').textContent=lang==='ar'?'EN':'ع';showTok();store.set('lang',lang)}
 function showTok(){$('#tok').textContent=$('#tok').getAttribute(`data-${lang}${tok}`)}
 setTheme(store.get('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'night':'sand'));setLang(lang);
-$('#theme').onclick=()=>setTheme(themes[(themes.indexOf(root.dataset.theme)+1)%3]);
+const tb=$('#theme'),tm=$('.tmenu');
+function openThemes(o){tm.hidden=!o;tb.setAttribute('aria-expanded',o);$$('[data-theme-pick]').forEach(b=>b.setAttribute('aria-checked',b.dataset.themePick===root.dataset.theme))}
+tb.onclick=()=>openThemes(tm.hidden);
+$$('[data-theme-pick]').forEach(b=>b.onclick=()=>{setTheme(b.dataset.themePick);openThemes(false);tb.focus()});
+document.addEventListener('click',e=>{if(!e.target.closest('.themer'))openThemes(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')openThemes(false)});
 $('#lang').onclick=()=>setLang(lang==='en'?'ar':'en');
 const nav=$('nav'),menu=$('.menu');
 menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'));
